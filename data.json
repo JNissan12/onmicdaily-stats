@@ -1,21 +1,21 @@
 {
  "goal_usd": 1500,
- "updated": "29/11/2026 12:37",
+ "updated": "29/11/2026 15:40",
  "channels": [
   {
    "date": "2026-11-29",
    "channel": "YouTube",
-   "posts": 28,
+   "posts": 30,
    "followers": 3,
-   "views": 5874,
-   "likes": 79
+   "views": 6165,
+   "likes": 85
   },
   {
    "date": "2026-11-29",
    "channel": "Instagram",
-   "posts": 19,
+   "posts": 21,
    "followers": 11,
-   "views": 1644,
+   "views": 1678,
    "likes": 9
   },
   {
@@ -57,7 +57,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 36,
+   "views": 37,
    "likes": 0,
    "earned_usd": null
   },
@@ -79,14 +79,58 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 8,
-   "likes": 0,
+   "views": 291,
+   "likes": 6,
    "earned_usd": null
   },
   {
    "url": "https://www.instagram.com/reel/DgVc4-FBBDf/",
    "channel": "Instagram",
    "title": "Cofertility CEO Lauren says the company is about to welcome its 100th Cofertility baby, within weeks",
+   "posted": "2026-11-29",
+   "campaign": "First Press",
+   "status": "Enviado",
+   "views": 33,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/UwStx6l7_tA",
+   "channel": "YouTube",
+   "title": "Why does anything new feel like a threat to people? 🧠",
+   "posted": "2026-11-29",
+   "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 4,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/7eDsRw9OT9k",
+   "channel": "YouTube",
+   "title": "Why can't you fall in love when you're bored? 💭",
+   "posted": "2026-11-29",
+   "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 4,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgVxjkKhqKd/",
+   "channel": "Instagram",
+   "title": "Cofertility CEO Lauren says she woke up to a LinkedIn testimonial from a recipient dad who had just ",
+   "posted": "2026-11-29",
+   "campaign": "First Press",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgVw65whxAp/",
+   "channel": "Instagram",
+   "title": "Cofertility CEO Lauren says the company tries to show up as a soft landing spot, a hug of a brand, b",
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
