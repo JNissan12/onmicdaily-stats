@@ -1,45 +1,45 @@
 {
  "goal_usd": 1500,
- "updated": "28/11/2026 23:22",
+ "updated": "29/11/2026 05:14",
  "channels": [
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "channel": "YouTube",
    "posts": 27,
    "followers": 3,
-   "views": 5863,
+   "views": 5865,
    "likes": 79
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "channel": "Instagram",
    "posts": 18,
    "followers": 11,
-   "views": 1501,
+   "views": 1619,
    "likes": 9
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "channel": "TikTok",
-   "posts": 18,
-   "followers": 3,
-   "views": 5673,
-   "likes": 173
+   "posts": 19,
+   "followers": 4,
+   "views": 6147,
+   "likes": 175
   }
  ],
  "markets": [
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "marketplace": "Content Rewards",
    "earned_usd": 0,
    "pending_usd": 0,
    "paid_usd": 0,
-   "submitted": 65,
+   "submitted": 68,
    "approved": 1,
    "rejected": 1
   },
   {
-   "date": "2026-11-22",
+   "date": "2026-11-29",
    "marketplace": "Vyro",
    "earned_usd": 0,
    "pending_usd": 0,
@@ -57,7 +57,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 0,
+   "views": 13,
    "likes": 0,
    "earned_usd": null
   },
@@ -68,7 +68,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 0,
+   "views": 105,
    "likes": 0,
    "earned_usd": null
   },
@@ -123,7 +123,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 70,
+   "views": 72,
    "likes": 0,
    "earned_usd": null
   },
@@ -194,6 +194,17 @@
    "earned_usd": null
   },
   {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713458386016193810",
+   "channel": "TikTok",
+   "title": "Scout CEO Ethan Arpi says that on Amazon you type \"blue dress\" into a search box. On Scout you just ",
+   "posted": "2026-11-28",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 71,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
    "url": "https://www.youtube.com/shorts/0MHR8XZfo_0",
    "channel": "YouTube",
    "title": "\"Starting a SaaS company today? You'll have a bad time\" 🤔",
@@ -233,7 +244,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 1,
+   "views": 2,
    "likes": null,
    "earned_usd": null
   },
@@ -277,7 +288,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 493,
+   "views": 515,
    "likes": null,
    "earned_usd": null
   },
@@ -288,7 +299,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 135,
+   "views": 373,
    "likes": null,
    "earned_usd": null
   },
@@ -299,7 +310,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 67,
+   "views": 141,
    "likes": null,
    "earned_usd": null
   },
@@ -310,7 +321,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 70,
+   "views": 121,
    "likes": null,
    "earned_usd": null
   },
@@ -376,7 +387,7 @@
    "posted": "2026-11-22",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 513,
+   "views": 530,
    "likes": null,
    "earned_usd": null
   },
