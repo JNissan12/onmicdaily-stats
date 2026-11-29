@@ -1,40 +1,40 @@
 {
  "goal_usd": 1500,
- "updated": "27/11/2026 23:20",
+ "updated": "28/11/2026 23:22",
  "channels": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "channel": "YouTube",
    "posts": 27,
    "followers": 3,
-   "views": 5642,
+   "views": 5863,
    "likes": 79
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "channel": "Instagram",
-   "posts": 16,
+   "posts": 18,
    "followers": 11,
-   "views": 1358,
+   "views": 1501,
    "likes": 9
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "channel": "TikTok",
-   "posts": 10,
+   "posts": 18,
    "followers": 3,
-   "views": null,
-   "likes": 153
+   "views": 5673,
+   "likes": 173
   }
  ],
  "markets": [
   {
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "marketplace": "Content Rewards",
    "earned_usd": 0,
-   "pending_usd": null,
-   "paid_usd": null,
-   "submitted": 46,
+   "pending_usd": 0,
+   "paid_usd": 0,
+   "submitted": 65,
    "approved": 1,
    "rejected": 1
   },
@@ -51,13 +51,35 @@
  ],
  "posts": [
   {
+   "url": "https://www.instagram.com/reel/DgUDYIch-qC/",
+   "channel": "Instagram",
+   "title": "Cofertility CEO Lauren says very few egg banks or egg donation companies even list their leadership ",
+   "posted": "2026-11-29",
+   "campaign": "First Press",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgUC280BW0d/",
+   "channel": "Instagram",
+   "title": "Cofertility CEO Lauren says no path to parenthood should ever feel shameful or stigmatized. She poin",
+   "posted": "2026-11-29",
+   "campaign": "First Press",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
    "url": "https://www.youtube.com/shorts/yfcuNkRpAjI",
    "channel": "YouTube",
    "title": "\"Starting a company used to be a nightmare. Here's what changed 🤔\"",
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 31,
+   "views": 62,
    "likes": 1,
    "earned_usd": null
   },
@@ -68,7 +90,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 22,
+   "views": 36,
    "likes": 0,
    "earned_usd": null
   },
@@ -79,7 +101,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 129,
+   "views": 130,
    "likes": 0,
    "earned_usd": null
   },
@@ -90,7 +112,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 68,
+   "views": 103,
    "likes": 0,
    "earned_usd": null
   },
@@ -101,7 +123,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 11,
+   "views": 70,
    "likes": 0,
    "earned_usd": null
   },
@@ -112,7 +134,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 9,
+   "views": 89,
    "likes": 0,
    "earned_usd": null
   },
@@ -123,7 +145,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 4,
+   "views": 52,
    "likes": 0,
    "earned_usd": null
   },
@@ -134,7 +156,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 123,
+   "views": 124,
    "likes": 0,
    "earned_usd": null
   },
@@ -145,7 +167,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 0,
+   "views": 34,
    "likes": 0,
    "earned_usd": null
   },
@@ -156,7 +178,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 3,
+   "views": 35,
    "likes": 0,
    "earned_usd": null
   },
@@ -167,7 +189,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 0,
+   "views": 26,
    "likes": 0,
    "earned_usd": null
   },
@@ -178,7 +200,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 27,
+   "views": 30,
    "likes": 0,
    "earned_usd": null
   },
@@ -205,13 +227,101 @@
    "earned_usd": null
   },
   {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713087079399361813",
+   "channel": "TikTok",
+   "title": "Scout CEO Ethan Arpi says that when he asks ChatGPT for a product recommendation, he adds: make sure",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 1,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713085908983024917",
+   "channel": "TikTok",
+   "title": "Scout CEO Ethan Arpi on what a retailer owns in the age of AI shopping: your data. Inventory levels,",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 1,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713071295637753089",
+   "channel": "TikTok",
+   "title": "Scout CEO Ethan Arpi says trust will come from your own agent, the one thing purely incentivized to ",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 0,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713070184004766977",
+   "channel": "TikTok",
+   "title": "Egg freezing was still considered experimental until 2012, says Cofertility CEO Lauren. In roughly 1",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 0,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713055625353170196",
+   "channel": "TikTok",
+   "title": "Cofertility CEO Lauren says women are taught almost only how not to get pregnant through their teens",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 493,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713054812203486471",
+   "channel": "TikTok",
+   "title": "Press On Ventures co-founder Willie Litvack explains what running a startup is really like: small bu",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 135,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713041015011118342",
+   "channel": "TikTok",
+   "title": "Press On Ventures' Willie Litvack admits he has a hard time going to sleep now: with AI tools he can",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 67,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713039377684860212",
+   "channel": "TikTok",
+   "title": "Press On Ventures' Willie Litvack says many young founders raise venture money for the prestige, not",
+   "posted": "2026-11-27",
+   "campaign": "First Press Podcast",
+   "status": "Pendiente",
+   "views": 70,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
    "url": "https://www.tiktok.com/@onmicdaily/video/7712707949503745300",
    "channel": "TikTok",
    "title": "Press On Ventures' Willie Litvack says you don't need eight engineers to build your MVP anymore, bec",
    "posted": "2026-11-26",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 247,
+   "views": 469,
    "likes": null,
    "earned_usd": null
   },
@@ -222,7 +332,7 @@
    "posted": "2026-11-26",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 519,
+   "views": 525,
    "likes": null,
    "earned_usd": null
   },
