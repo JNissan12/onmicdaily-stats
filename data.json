@@ -1,21 +1,21 @@
 {
  "goal_usd": 1500,
- "updated": "29/11/2026 15:40",
+ "updated": "29/11/2026 18:19",
  "channels": [
   {
    "date": "2026-11-29",
    "channel": "YouTube",
-   "posts": 30,
+   "posts": 28,
    "followers": 3,
-   "views": 6165,
-   "likes": 85
+   "views": 6544,
+   "likes": 91
   },
   {
    "date": "2026-11-29",
    "channel": "Instagram",
-   "posts": 21,
+   "posts": 22,
    "followers": 11,
-   "views": 1678,
+   "views": 1767,
    "likes": 9
   },
   {
@@ -51,6 +51,28 @@
  ],
  "posts": [
   {
+   "url": "https://www.youtube.com/shorts/LeWmVL5mG9w",
+   "channel": "YouTube",
+   "title": "Is respect a value or a science? 🔍",
+   "posted": "2026-11-30",
+   "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgWFSStB9KG/",
+   "channel": "Instagram",
+   "title": "Press On Ventures founder Willie Litvack was 24 when he started SquadUp, a ticketing startup competi",
+   "posted": "2026-11-30",
+   "campaign": "First Press",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
    "url": "https://www.instagram.com/reel/DgUDYIch-qC/",
    "channel": "Instagram",
    "title": "Cofertility CEO Lauren says very few egg banks or egg donation companies even list their leadership ",
@@ -79,8 +101,8 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 291,
-   "likes": 6,
+   "views": 466,
+   "likes": 7,
    "earned_usd": null
   },
   {
@@ -90,7 +112,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 33,
+   "views": 40,
    "likes": 0,
    "earned_usd": null
   },
@@ -101,8 +123,8 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 4,
-   "likes": 0,
+   "views": 124,
+   "likes": 3,
    "earned_usd": null
   },
   {
@@ -112,8 +134,8 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 4,
-   "likes": 0,
+   "views": 90,
+   "likes": 2,
    "earned_usd": null
   },
   {
@@ -123,7 +145,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 0,
+   "views": 69,
    "likes": 0,
    "earned_usd": null
   },
@@ -134,7 +156,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 0,
+   "views": 13,
    "likes": 0,
    "earned_usd": null
   },
@@ -420,7 +442,7 @@
    "posted": "2026-11-23",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 3,
+   "views": 1,
    "likes": 0,
    "earned_usd": null
   },
