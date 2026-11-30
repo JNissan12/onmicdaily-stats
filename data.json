@@ -1,13 +1,13 @@
 {
  "goal_usd": 1500,
- "updated": "29/11/2026 20:14",
+ "updated": "29/11/2026 21:13",
  "channels": [
   {
    "date": "2026-11-29",
    "channel": "YouTube",
-   "posts": 31,
+   "posts": 32,
    "followers": 3,
-   "views": 6852,
+   "views": 6937,
    "likes": 91
   },
   {
@@ -15,7 +15,7 @@
    "channel": "Instagram",
    "posts": 22,
    "followers": 11,
-   "views": 1792,
+   "views": 1845,
    "likes": 9
   },
   {
@@ -68,7 +68,7 @@
    "posted": "2026-11-30",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 15,
+   "views": 60,
    "likes": 0,
    "earned_usd": null
   },
@@ -78,6 +78,17 @@
    "title": "Why the \"in love\" feeling can't last, and what a relationship really needs 🧠",
    "posted": "2026-11-30",
    "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 12,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/CmPp-bVwlv4",
+   "channel": "YouTube",
+   "title": "\"I think I got it\": the IVF injection nobody warned him about 💉",
+   "posted": "2026-11-30",
+   "campaign": "First Press",
    "status": "Enviado",
    "views": 0,
    "likes": 0,
@@ -90,7 +101,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 37,
+   "views": 39,
    "likes": 0,
    "earned_usd": null
   },
@@ -134,7 +145,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 271,
+   "views": 324,
    "likes": 3,
    "earned_usd": null
   },
@@ -145,7 +156,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 132,
+   "views": 152,
    "likes": 2,
    "earned_usd": null
   },
@@ -156,7 +167,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 75,
+   "views": 81,
    "likes": 0,
    "earned_usd": null
   },
