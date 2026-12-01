@@ -1,13 +1,13 @@
 {
  "goal_usd": 1500,
- "updated": "30/11/2026 20:13",
+ "updated": "30/11/2026 20:39",
  "channels": [
   {
    "date": "2026-11-30",
    "channel": "YouTube",
-   "posts": 33,
+   "posts": 34,
    "followers": 6,
-   "views": 8759,
+   "views": 8773,
    "likes": 100
   },
   {
@@ -51,6 +51,17 @@
  ],
  "posts": [
   {
+   "url": "https://www.youtube.com/shorts/f-M7_nnL9Cc",
+   "channel": "YouTube",
+   "title": "How do you tell who is really in charge in a group? 🧠",
+   "posted": "2026-12-01",
+   "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
    "url": "https://www.youtube.com/shorts/LeWmVL5mG9w",
    "channel": "YouTube",
    "title": "Is respect a value or a science? 🔍",
@@ -90,7 +101,7 @@
    "posted": "2026-11-30",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 67,
+   "views": 73,
    "likes": 1,
    "earned_usd": null
   },
@@ -156,7 +167,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 805,
+   "views": 813,
    "likes": 3,
    "earned_usd": null
   },
