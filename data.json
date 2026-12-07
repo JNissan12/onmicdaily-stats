@@ -1,40 +1,40 @@
 {
  "goal_usd": 1500,
- "updated": "30/11/2026 20:39",
+ "updated": "07/12/2026 00:39",
  "channels": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "channel": "YouTube",
    "posts": 34,
    "followers": 6,
-   "views": 8773,
-   "likes": 100
+   "views": 10120,
+   "likes": 104
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "channel": "Instagram",
    "posts": 22,
    "followers": 11,
-   "views": 2106,
+   "views": 2109,
    "likes": 9
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "channel": "TikTok",
-   "posts": 23,
+   "posts": 25,
    "followers": 5,
-   "views": 8100,
-   "likes": 203
+   "views": 10123,
+   "likes": 226
   }
  ],
  "markets": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "marketplace": "Content Rewards",
    "earned_usd": 0,
    "pending_usd": 0,
    "paid_usd": 0,
-   "submitted": 82,
+   "submitted": 86,
    "approved": 1,
    "rejected": 1
   },
@@ -57,8 +57,8 @@
    "posted": "2026-12-01",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 0,
-   "likes": 0,
+   "views": 1115,
+   "likes": 5,
    "earned_usd": null
   },
   {
@@ -90,7 +90,7 @@
    "posted": "2026-11-30",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 512,
+   "views": 570,
    "likes": 2,
    "earned_usd": null
   },
@@ -101,7 +101,7 @@
    "posted": "2026-11-30",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 73,
+   "views": 91,
    "likes": 1,
    "earned_usd": null
   },
@@ -112,8 +112,30 @@
    "posted": "2026-11-30",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 154,
+   "views": 265,
    "likes": 1,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7714152076334484757",
+   "channel": "TikTok",
+   "title": "Dr. Guillaume Dulude, on The Jordan Harbinger Show: when you are surviving in a difficult environmen",
+   "posted": "2026-11-30",
+   "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 526,
+   "likes": null,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.tiktok.com/@onmicdaily/video/7713993264126315797",
+   "channel": "TikTok",
+   "title": "Dr. Guillaume Dulude says there are three things to look for first when you want to read someone qui",
+   "posted": "2026-11-30",
+   "campaign": "Dulude",
+   "status": "Enviado",
+   "views": 513,
+   "likes": null,
    "earned_usd": null
   },
   {
@@ -145,7 +167,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 864,
+   "views": 871,
    "likes": 8,
    "earned_usd": null
   },
@@ -167,7 +189,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 813,
+   "views": 821,
    "likes": 3,
    "earned_usd": null
   },
@@ -178,7 +200,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 483,
+   "views": 492,
    "likes": 6,
    "earned_usd": null
   },
@@ -189,7 +211,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 107,
+   "views": 109,
    "likes": 0,
    "earned_usd": null
   },
@@ -200,7 +222,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 111,
+   "views": 112,
    "likes": 0,
    "earned_usd": null
   },
@@ -211,7 +233,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 428,
+   "views": 521,
    "likes": null,
    "earned_usd": null
   },
@@ -222,7 +244,7 @@
    "posted": "2026-11-29",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 195,
+   "views": 522,
    "likes": null,
    "earned_usd": null
   },
@@ -233,7 +255,7 @@
    "posted": "2026-11-29",
    "campaign": "Dr. Guillaume Dulude - Psychology Clipping",
    "status": "Pendiente",
-   "views": 627,
+   "views": 638,
    "likes": null,
    "earned_usd": null
   },
@@ -244,7 +266,7 @@
    "posted": "2026-11-29",
    "campaign": "Dr. Guillaume Dulude - Psychology Clipping",
    "status": "Pendiente",
-   "views": 209,
+   "views": 581,
    "likes": null,
    "earned_usd": null
   },
@@ -255,7 +277,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 64,
+   "views": 65,
    "likes": 1,
    "earned_usd": null
   },
@@ -266,7 +288,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 37,
+   "views": 39,
    "likes": 0,
    "earned_usd": null
   },
@@ -299,7 +321,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 74,
+   "views": 82,
    "likes": 0,
    "earned_usd": null
   },
@@ -321,7 +343,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 53,
+   "views": 54,
    "likes": 0,
    "earned_usd": null
   },
@@ -343,7 +365,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 36,
+   "views": 37,
    "likes": 0,
    "earned_usd": null
   },
@@ -376,7 +398,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 417,
+   "views": 556,
    "likes": null,
    "earned_usd": null
   },
@@ -387,7 +409,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 29,
+   "views": 30,
    "likes": 0,
    "earned_usd": null
   },
@@ -431,7 +453,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 1,
+   "views": 2,
    "likes": null,
    "earned_usd": null
   },
@@ -453,7 +475,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 0,
+   "views": 1,
    "likes": null,
    "earned_usd": null
   },
@@ -464,7 +486,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 515,
+   "views": 517,
    "likes": null,
    "earned_usd": null
   },
@@ -475,7 +497,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 452,
+   "views": 481,
    "likes": null,
    "earned_usd": null
   },
@@ -486,7 +508,7 @@
    "posted": "2026-11-27",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 173,
+   "views": 174,
    "likes": null,
    "earned_usd": null
   },
@@ -508,7 +530,7 @@
    "posted": "2026-11-26",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 469,
+   "views": 470,
    "likes": null,
    "earned_usd": null
   },
@@ -519,7 +541,7 @@
    "posted": "2026-11-26",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 525,
+   "views": 530,
    "likes": null,
    "earned_usd": null
   },
@@ -563,7 +585,7 @@
    "posted": "2026-11-22",
    "campaign": "First Press Podcast",
    "status": "Pendiente",
-   "views": 530,
+   "views": 531,
    "likes": null,
    "earned_usd": null
   },
@@ -717,7 +739,7 @@
    "posted": "2026-11-10",
    "campaign": "TJR $50,000 Clipping Campaign",
    "status": "Pendiente",
-   "views": 788,
+   "views": 789,
    "likes": null,
    "earned_usd": null
   },
@@ -728,7 +750,7 @@
    "posted": "2026-11-09",
    "campaign": "Trevor Milton",
    "status": "Sin enviar",
-   "views": 5,
+   "views": 6,
    "likes": 0,
    "earned_usd": null
   },
@@ -772,7 +794,7 @@
    "posted": "2026-11-08",
    "campaign": "Trevor Milton",
    "status": "Enviado",
-   "views": 617,
+   "views": 619,
    "likes": 5,
    "earned_usd": null
   },
@@ -783,7 +805,7 @@
    "posted": "2026-11-06",
    "campaign": "Mark Manson",
    "status": "Enviado",
-   "views": 271,
+   "views": 273,
    "likes": 5,
    "earned_usd": null
   },
@@ -893,8 +915,8 @@
    "posted": "2026-11-02",
    "campaign": "Worlds First",
    "status": "Enviado",
-   "views": 38,
-   "likes": 1,
+   "views": 40,
+   "likes": 0,
    "earned_usd": null
   },
   {
