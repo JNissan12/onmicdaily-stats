@@ -1,11 +1,11 @@
 {
  "goal_usd": 1500,
- "updated": "07/12/2026 20:25",
+ "updated": "07/12/2026 21:19",
  "channels": [
   {
    "date": "2026-12-07",
    "channel": "YouTube",
-   "posts": 35,
+   "posts": 37,
    "followers": 6,
    "views": 10122,
    "likes": 104
@@ -13,7 +13,7 @@
   {
    "date": "2026-12-07",
    "channel": "Instagram",
-   "posts": 24,
+   "posts": 25,
    "followers": 11,
    "views": 2109,
    "likes": 9
@@ -87,6 +87,28 @@
    "url": "https://www.instagram.com/reel/Dgq5RIfM_lN/",
    "channel": "Instagram",
    "title": "TJR says 99.9% of people look at someone like him, Elon Musk or Jeff Bezos and list excuses for why ",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/MZQBKqSkcjA",
+   "channel": "YouTube",
+   "title": "What TJR would tell his broke, depressed younger self",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgrAIZRsVdN/",
+   "channel": "Instagram",
+   "title": "TJR called it his absolute hell: terrible mental health, no money, nobody to talk to, few friends. N",
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
