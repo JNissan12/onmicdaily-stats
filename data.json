@@ -1,19 +1,19 @@
 {
  "goal_usd": 1500,
- "updated": "07/12/2026 00:39",
+ "updated": "07/12/2026 20:25",
  "channels": [
   {
    "date": "2026-12-07",
    "channel": "YouTube",
-   "posts": 34,
+   "posts": 35,
    "followers": 6,
-   "views": 10120,
+   "views": 10122,
    "likes": 104
   },
   {
    "date": "2026-12-07",
    "channel": "Instagram",
-   "posts": 22,
+   "posts": 24,
    "followers": 11,
    "views": 2109,
    "likes": 9
@@ -51,13 +51,57 @@
  ],
  "posts": [
   {
+   "url": "https://www.youtube.com/shorts/ReFxjUxLW0A",
+   "channel": "YouTube",
+   "title": "He wrote '1 million subscribers' in his journal every day",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Pj4FjHVJr6c",
+   "channel": "YouTube",
+   "title": "Nothing changes if nothing changes",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgq5xyDMw8h/",
+   "channel": "Instagram",
+   "title": "Why spend most of your life working for a boss you hate, at a job you hate, living a life you hate, ",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgq5RIfM_lN/",
+   "channel": "Instagram",
+   "title": "TJR says 99.9% of people look at someone like him, Elon Musk or Jeff Bezos and list excuses for why ",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
    "url": "https://www.youtube.com/shorts/f-M7_nnL9Cc",
    "channel": "YouTube",
    "title": "How do you tell who is really in charge in a group? 🧠",
    "posted": "2026-12-01",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 1115,
+   "views": 1117,
    "likes": 5,
    "earned_usd": null
   },
