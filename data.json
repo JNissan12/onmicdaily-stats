@@ -1,19 +1,19 @@
 {
  "goal_usd": 1500,
- "updated": "07/12/2026 22:17",
+ "updated": "07/12/2026 23:26",
  "channels": [
   {
    "date": "2026-12-07",
    "channel": "YouTube",
-   "posts": 38,
+   "posts": 40,
    "followers": 6,
-   "views": 10124,
+   "views": 10123,
    "likes": 104
   },
   {
    "date": "2026-12-07",
    "channel": "Instagram",
-   "posts": 26,
+   "posts": 27,
    "followers": 11,
    "views": 2109,
    "likes": 9
@@ -101,7 +101,7 @@
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "earned_usd": null
   },
@@ -131,6 +131,39 @@
    "url": "https://www.instagram.com/reel/DgrHADZM9yK/",
    "channel": "Instagram",
    "title": "As an unprofitable trader, TJR wrote 'I want to make $10,000 a month' in a notebook and thought it w",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/J4wjeW5Lw9s",
+   "channel": "YouTube",
+   "title": "The one thing that helped TJR most when he started: volume",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.youtube.com/shorts/y4WNQpjjFi0",
+   "channel": "YouTube",
+   "title": "$1 million in the S&P 500 becomes $30 million in 30 years",
+   "posted": "2026-12-08",
+   "campaign": "Tjr100K",
+   "status": "Enviado",
+   "views": 0,
+   "likes": 0,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgrOAj7AOnY/",
+   "channel": "Instagram",
+   "title": "TJR's strategy wins about 63% of the time. His example: if a coin landed heads 63% of the time and y",
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
