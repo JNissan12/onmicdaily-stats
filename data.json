@@ -1,17 +1,17 @@
 {
  "goal_usd": 1500,
- "updated": "08/12/2026 05:11",
+ "updated": "18/12/2026 04:03",
  "channels": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-18",
    "channel": "YouTube",
    "posts": 40,
    "followers": 6,
-   "views": 10204,
+   "views": 10318,
    "likes": 105
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-18",
    "channel": "Instagram",
    "posts": 27,
    "followers": 11,
@@ -19,17 +19,17 @@
    "likes": 9
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-18",
    "channel": "TikTok",
-   "posts": 32,
+   "posts": null,
    "followers": 6,
-   "views": 12575,
-   "likes": 307
+   "views": null,
+   "likes": 323
   }
  ],
  "markets": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-18",
    "marketplace": "Content Rewards",
    "earned_usd": 0,
    "pending_usd": 0,
@@ -39,14 +39,14 @@
    "rejected": 1
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-18",
    "marketplace": "Vyro",
    "earned_usd": 0,
    "pending_usd": 0,
    "paid_usd": 0,
-   "submitted": null,
-   "approved": null,
-   "rejected": null
+   "submitted": 0,
+   "approved": 0,
+   "rejected": 0
   }
  ],
  "posts": [
@@ -57,7 +57,7 @@
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
-   "views": 2,
+   "views": 8,
    "likes": 0,
    "earned_usd": null
   },
@@ -68,7 +68,7 @@
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "earned_usd": null
   },
@@ -101,7 +101,7 @@
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
-   "views": 69,
+   "views": 154,
    "likes": 1,
    "earned_usd": null
   },
@@ -123,7 +123,7 @@
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
-   "views": 2,
+   "views": 4,
    "likes": 0,
    "earned_usd": null
   },
@@ -156,7 +156,7 @@
    "posted": "2026-12-08",
    "campaign": "Tjr100K",
    "status": "Enviado",
-   "views": 6,
+   "views": 18,
    "likes": 0,
    "earned_usd": null
   },
@@ -266,7 +266,7 @@
    "posted": "2026-12-01",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 1117,
+   "views": 1120,
    "likes": 5,
    "earned_usd": null
   },
@@ -409,7 +409,7 @@
    "posted": "2026-11-29",
    "campaign": "Dulude",
    "status": "Enviado",
-   "views": 492,
+   "views": 493,
    "likes": 6,
    "earned_usd": null
   },
@@ -530,7 +530,7 @@
    "posted": "2026-11-28",
    "campaign": "First Press",
    "status": "Enviado",
-   "views": 82,
+   "views": 83,
    "likes": 0,
    "earned_usd": null
   },
@@ -1003,7 +1003,7 @@
    "posted": "2026-11-08",
    "campaign": "Trevor Milton",
    "status": "Enviado",
-   "views": 619,
+   "views": 620,
    "likes": 5,
    "earned_usd": null
   },
@@ -1014,7 +1014,7 @@
    "posted": "2026-11-06",
    "campaign": "Mark Manson",
    "status": "Enviado",
-   "views": 273,
+   "views": 274,
    "likes": 5,
    "earned_usd": null
   },
@@ -1080,7 +1080,7 @@
    "posted": "2026-11-03",
    "campaign": "Mark Manson",
    "status": "Enviado",
-   "views": 1211,
+   "views": 1212,
    "likes": 14,
    "earned_usd": null
   },
