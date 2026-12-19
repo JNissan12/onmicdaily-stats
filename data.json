@@ -1,6 +1,6 @@
 {
  "goal_usd": 1500,
- "updated": "18/12/2026 18:13",
+ "updated": "18/12/2026 20:13",
  "channels": [
   {
    "date": "2026-12-18",
@@ -13,10 +13,10 @@
   {
    "date": "2026-12-18",
    "channel": "Instagram",
-   "posts": 28,
+   "posts": 29,
    "followers": 11,
-   "views": 2109,
-   "likes": 9
+   "views": 2218,
+   "likes": 10
   },
   {
    "date": "2026-12-18",
@@ -54,6 +54,17 @@
    "url": "https://www.instagram.com/reel/DhML07PTNvb/",
    "channel": "Instagram",
    "title": "Providence's magic quill gives her guinea pig Airbag the power of speech, and he can't believe it ei",
+   "posted": "2026-12-21",
+   "campaign": "Cloudgirl",
+   "status": "Enviado",
+   "views": 109,
+   "likes": 1,
+   "earned_usd": null
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhMZjufSadh/",
+   "channel": "Instagram",
+   "title": "Providence wants to save the world like her parents did, and not everyone thinks she can do it by he",
    "posted": "2026-12-21",
    "campaign": "Cloudgirl",
    "status": "Enviado",
